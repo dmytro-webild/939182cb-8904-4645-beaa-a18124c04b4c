@@ -26,6 +26,10 @@ export default function Layout() {
               href: "#gallery"
             },
             {
+              name: "Parceiros",
+              href: "#certifications"
+            },
+            {
               name: "Contacto",
               href: "#contact"
             }
@@ -53,6 +57,10 @@ export default function Layout() {
                 {
                   text: "Self Storage",
                   href: "#gallery"
+                },
+                {
+                  text: "Parceiros & Certificações",
+                  href: "#certifications"
                 },
                 {
                   text: "Sobre Nós",

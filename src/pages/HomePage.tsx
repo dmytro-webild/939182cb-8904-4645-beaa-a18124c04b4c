@@ -4,6 +4,7 @@ import ServicesPixelBoxes from "@/components/sections/features/ServicesPixelBoxe
 import GalleryGlyphRail from "@/components/sections/gallery/GalleryGlyphRail";
 import PricingPixelPlans from "@/components/sections/pricing/PricingPixelPlans";
 import TestimonialPixelCarousel from "@/components/sections/testimonial/TestimonialPixelCarousel";
+import CertificationsPixelStrip from "@/components/sections/partners/CertificationsPixelStrip";
 import FaqPixelToggleRows from "@/components/sections/faq/FaqPixelToggleRows";
 import ContactFormPhoto from "@/components/sections/contact/ContactFormPhoto";
 import GlyphFieldStage from "@/components/kit/GlyphFieldStage";
@@ -259,10 +260,70 @@ export default function HomePage() {
         />
       </div>
 
+      <div id="certifications" data-webild-section="CertificationsPixelStrip" data-webild-section-id="CertificationsPixelStrip-1" data-section="certifications">
+        <CertificationsPixelStrip
+          number="07"
+          label="PARCEIROS"
+          title="Certificações & Parceiros"
+          tag="FARO & ALGARVE"
+          description="Reforçamos a credibilidade profissional do K4Y Group através do rigoroso cumprimento de normas, licenças oficiais do setor e parcerias estratégicas no Distrito de Faro."
+          items={[
+            {
+              title: "IMPIC",
+              subtitle: "Licença AMI Mediação Imobiliária",
+              badge: "LICENÇA AMI [CONFIRMAR]",
+              description: "Regulação e supervisão oficial das atividades de mediação imobiliária e construção em Portugal.",
+              location: "Portugal / Algarve",
+              icon: "award"
+            },
+            {
+              title: "APEMIP",
+              subtitle: "Associação de Mediação Imobiliária",
+              badge: "MEMBRO AUTORIZADO",
+              description: "Associação dos Profissionais e Empresas de Mediação Imobiliária de Portugal, garantindo ética e transparência.",
+              location: "Nacional & Regional",
+              icon: "shield"
+            },
+            {
+              title: "ACRAL Faro",
+              subtitle: "Associação Empresarial do Algarve",
+              badge: "PARCEIRO EMPRESARIAL",
+              description: "Associação do Comércio e Serviços da Região do Algarve, promovendo o desenvolvimento económico em Faro.",
+              location: "Faro, Algarve",
+              icon: "building"
+            },
+            {
+              title: "APSS Portugal",
+              subtitle: "Associação Portuguesa de Self Storage",
+              badge: "PADRÃO SEGURANÇA",
+              description: "Normas de excelência, segurança de acessos 24/7 e gestão de instalações de armazenamento.",
+              location: "Portugal",
+              icon: "warehouse"
+            },
+            {
+              title: "Município de Faro",
+              subtitle: "Desenvolvimento Local & Urbano",
+              badge: "AUTORIDADE LOCAL",
+              description: "Parceria e investimento continuado na requalificação e infraestrutura do concelho de Faro.",
+              location: "Faro, Portugal",
+              icon: "mappin"
+            },
+            {
+              title: "CCDR Algarve",
+              subtitle: "Desenvolvimento Regional",
+              badge: "CONFORMIDADE REGIONAL",
+              description: "Alinhamento com as diretrizes de desenvolvimento sustentável e ordenamento do território algarvio.",
+              location: "Região do Algarve",
+              icon: "check"
+            }
+          ]}
+        />
+      </div>
+
       <div id="faq" data-webild-section="FaqPixelToggleRows" data-webild-section-id="FaqPixelToggleRows-1" data-section="faq">
         <FaqPixelToggleRows
-          index="07"
-          tag="SEC-07"
+          index="08"
+          tag="SEC-08"
           title="Perguntas Frequentes"
           items={[
             {
