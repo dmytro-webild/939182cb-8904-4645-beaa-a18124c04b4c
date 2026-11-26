@@ -22,6 +22,10 @@ export default function Layout() {
               href: "#services"
             },
             {
+              name: "Média & Clientes",
+              href: "#trust"
+            },
+            {
               name: "Self Storage",
               href: "#gallery"
             },
@@ -53,6 +57,10 @@ export default function Layout() {
                 {
                   text: "Real Estate",
                   href: "#services"
+                },
+                {
+                  text: "Média & Clientes",
+                  href: "#trust"
                 },
                 {
                   text: "Self Storage",
