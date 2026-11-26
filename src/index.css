@@ -40,7 +40,7 @@
   --tint-2: #c6d1f5;
   --tint-3: #dae1f6;
 
-  --font-heading: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Space Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 400;
@@ -133,7 +133,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Space Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
