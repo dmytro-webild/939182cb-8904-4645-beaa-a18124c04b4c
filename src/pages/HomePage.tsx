@@ -1,6 +1,8 @@
 import HeroGlyphField from "@/components/sections/hero/HeroGlyphField";
 import AboutStatementBoxes from "@/components/sections/about/AboutStatementBoxes";
 import ServicesPixelBoxes from "@/components/sections/features/ServicesPixelBoxes";
+import TrustMediaPixelSection from "@/components/sections/trust/TrustMediaPixelSection";
+import FloatingTrustBar from "@/components/sections/trust/FloatingTrustBar";
 import GalleryGlyphRail from "@/components/sections/gallery/GalleryGlyphRail";
 import PricingPixelPlans from "@/components/sections/pricing/PricingPixelPlans";
 import TestimonialPixelCarousel from "@/components/sections/testimonial/TestimonialPixelCarousel";
@@ -38,6 +40,8 @@ export default function HomePage() {
           introDelay={1.4}
         />
       </div>
+
+      <FloatingTrustBar />
 
       <div id="about" data-webild-section="AboutStatementBoxes" data-webild-section-id="AboutStatementBoxes-1" data-section="about">
         <AboutStatementBoxes
@@ -112,6 +116,16 @@ export default function HomePage() {
               href: "#contact"
             }
           ]}
+        />
+      </div>
+
+      <div id="trust" data-webild-section="TrustMediaPixelSection" data-webild-section-id="TrustMediaPixelSection-1" data-section="trust">
+        <TrustMediaPixelSection
+          number="03"
+          label="CREDIBILIDADE"
+          title="Média & Clientes de Destaque"
+          tag="FARO & ALGARVE"
+          description="A credibilidade dos nossos serviços de Real Estate e Self Storage é comprovada pelas referências na comunicação social regional e pela confiança de clientes institucionais."
         />
       </div>
 
