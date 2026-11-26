@@ -1,4 +1,5 @@
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 import { motion, useInView, useReducedMotion, type Variants } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
@@ -107,14 +108,24 @@ const FooterIndexColumns = ({
                   >
                     <h3 className="text-[length:var(--text-h3)] uppercase leading-[1.05] tracking-[var(--heading-tracking)] [overflow-wrap:anywhere]">{column.title}</h3>
                     <ul className="mt-auto flex flex-col pt-[clamp(1.5rem,3vw,2.5rem)]">
-                      {column.links.map((link, l) => (
-                        <li key={link.text + l} className="border-t border-border last:border-b">
-                          <a href={link.href} className="group flex items-center gap-3 py-3">
-                            <div aria-hidden="true" className="size-1.5 shrink-0 bg-accent" />
-                            <p className="min-w-0 text-[length:var(--text-small)] uppercase leading-[1.2] tracking-[-0.01em] transition-colors duration-300 group-hover:text-accent [overflow-wrap:anywhere]">{link.text}</p>
-                          </a>
-                        </li>
-                      ))}
+                      {column.links.map((link, l) => {
+                        const isInternal = link.href.startsWith("/") && !link.href.startsWith("//");
+                        return (
+                          <li key={link.text + l} className="border-t border-border last:border-b">
+                            {isInternal ? (
+                              <Link to={link.href} className="group flex items-center gap-3 py-3">
+                                <div aria-hidden="true" className="size-1.5 shrink-0 bg-accent" />
+                                <p className="min-w-0 text-[length:var(--text-small)] uppercase leading-[1.2] tracking-[-0.01em] transition-colors duration-300 group-hover:text-accent [overflow-wrap:anywhere]">{link.text}</p>
+                              </Link>
+                            ) : (
+                              <a href={link.href} className="group flex items-center gap-3 py-3">
+                                <div aria-hidden="true" className="size-1.5 shrink-0 bg-accent" />
+                                <p className="min-w-0 text-[length:var(--text-small)] uppercase leading-[1.2] tracking-[-0.01em] transition-colors duration-300 group-hover:text-accent [overflow-wrap:anywhere]">{link.text}</p>
+                              </a>
+                            )}
+                          </li>
+                        );
+                      })}
                     </ul>
                   </motion.nav>
                 </li>
