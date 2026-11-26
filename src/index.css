@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -13,7 +13,7 @@
   --primary-cta-text: #000000;
   --secondary-cta: #131313;
   --secondary-cta-text: #f2f2f2;
-  --background-accent: #14b8a6;
+  --background-accent: #fc201f;
 
   --background: #000000;
   --foreground: #f2f2f2;
@@ -36,12 +36,12 @@
   --border: #1d1d1d;
   --input: #303030;
   --ring: var(--primary-cta);
-  --tint-1: #0a5c53;
-  --tint-2: #07403a;
-  --tint-3: #042521;
+  --tint-1: #7e1010;
+  --tint-2: #580b0b;
+  --tint-3: #320606;
 
-  --font-heading: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Space Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 400;
   --heading-tracking: -0.04em;
@@ -126,14 +126,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     letter-spacing: -0.01em;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Space Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
