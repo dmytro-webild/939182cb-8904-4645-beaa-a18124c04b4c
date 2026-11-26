@@ -1,6 +1,7 @@
 import { Outlet } from "react-router-dom";
 import NavbarPixelBar from "@/components/navbars/NavbarPixelBar";
 import FooterIndexColumns from "@/components/sections/footer/FooterIndexColumns";
+import { MessageSquare } from "lucide-react";
 
 export default function Layout() {
   return (
@@ -11,23 +12,23 @@ export default function Layout() {
           navItems={[
             {
               name: "Início",
-              href: "#hero"
-            },
-            {
-              name: "Sobre Nós",
-              href: "#about"
+              href: "/"
             },
             {
               name: "Real Estate",
-              href: "#services"
+              href: "/real-estate"
             },
             {
               name: "Self Storage",
-              href: "#gallery"
+              href: "/self-storage"
             },
             {
               name: "Contacto",
-              href: "#contact"
+              href: "/contacto"
+            },
+            {
+              name: "Política de Privacidade",
+              href: "/politica-de-privacidade"
             }
           ]}
         />
@@ -35,6 +36,19 @@ export default function Layout() {
       <main className="flex-grow" data-button="default" data-card="filled" data-pattern="none">
         <Outlet />
       </main>
+
+      {/* Floating WhatsApp Button */}
+      <a
+        href="https://wa.me/351910000000"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Falar no WhatsApp"
+        className="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-[var(--primary-cta,#14b8a6)] text-black font-semibold px-4 py-3 shadow-lg transition-transform hover:scale-105 uppercase tracking-wide text-xs"
+      >
+        <MessageSquare className="w-5 h-5 fill-current" />
+        <span className="hidden sm:inline">Falar no WhatsApp</span>
+      </a>
+
       <footer data-webild-section="Footer" data-section="footer">
         <FooterIndexColumns
           brand="K4Y Group"
@@ -44,23 +58,19 @@ export default function Layout() {
               links: [
                 {
                   text: "Início",
-                  href: "#hero"
+                  href: "/"
                 },
                 {
                   text: "Real Estate",
-                  href: "#services"
+                  href: "/real-estate"
                 },
                 {
                   text: "Self Storage",
-                  href: "#gallery"
-                },
-                {
-                  text: "Sobre Nós",
-                  href: "#about"
+                  href: "/self-storage"
                 },
                 {
                   text: "Contacto",
-                  href: "#contact"
+                  href: "/contacto"
                 }
               ]
             },
@@ -77,11 +87,11 @@ export default function Layout() {
                 },
                 {
                   text: "Faro, Portugal",
-                  href: "#contact"
+                  href: "/contacto"
                 },
                 {
                   text: "Instagram @k4ygroup.pt",
-                  href: "#"
+                  href: "https://instagram.com/k4ygroup.pt"
                 }
               ]
             },
